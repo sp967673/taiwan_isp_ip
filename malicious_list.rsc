@@ -1,7 +1,7 @@
 # Malicious IP address-list update (Blue-Green Deployment)
-# Generated : 2026-12-01 18:06:04 UTC
+# Generated : 2026-12-02 18:06:04 UTC
 # Source    : FireHOL Level1 + Spamhaus DROP
-# Entries   : 4626
+# Entries   : 4633
 
 :global currentActive [/ip firewall raw get [find comment="RAW-1: Drop malicious IPs"] src-address-list]
 :global targetList "malicious_a"
@@ -34,6 +34,7 @@ add address="5.175.189.0/24" list=$targetList
 add address="5.175.253.0/24" list=$targetList
 add address="5.183.60.0/22" list=$targetList
 add address="5.188.236.0/23" list=$targetList
+add address="5.226.140.0/24" list=$targetList
 add address="5.230.201.0/24" list=$targetList
 add address="5.231.63.0/24" list=$targetList
 add address="10.0.0.0/8" list=$targetList
@@ -86,6 +87,7 @@ add address="31.56.52.0/23" list=$targetList
 add address="31.57.184.0/23" list=$targetList
 add address="31.59.163.0/24" list=$targetList
 add address="31.76.32.0/24" list=$targetList
+add address="31.76.118.0/24" list=$targetList
 add address="31.129.49.0/24" list=$targetList
 add address="31.217.252.0/24" list=$targetList
 add address="31.222.236.0/24" list=$targetList
@@ -231,6 +233,7 @@ add address="45.152.149.0/24" list=$targetList
 add address="45.153.34.0/24" list=$targetList
 add address="45.154.98.0/24" list=$targetList
 add address="45.156.87.0/24" list=$targetList
+add address="45.156.128.0/24" list=$targetList
 add address="45.192.178.0/23" list=$targetList
 add address="45.192.211.0/24" list=$targetList
 add address="45.194.92.0/24" list=$targetList
@@ -277,9 +280,11 @@ add address="62.60.134.0/23" list=$targetList
 add address="62.60.188.0/22" list=$targetList
 add address="62.60.226.0/24" list=$targetList
 add address="62.204.41.0/24" list=$targetList
+add address="62.233.51.0/24" list=$targetList
 add address="63.80.8.0/22" list=$targetList
 add address="63.246.160.0/19" list=$targetList
 add address="64.15.0.0/20" list=$targetList
+add address="64.62.197.0/24" list=$targetList
 add address="64.69.97.0/24" list=$targetList
 add address="64.69.98.0/24" list=$targetList
 add address="64.69.100.0/23" list=$targetList
@@ -292,6 +297,7 @@ add address="64.89.160.0/22" list=$targetList
 add address="64.92.224.0/20" list=$targetList
 add address="64.116.200.0/21" list=$targetList
 add address="64.204.37.0/24" list=$targetList
+add address="64.205.72.0/24" list=$targetList
 add address="64.205.156.0/22" list=$targetList
 add address="64.205.164.0/22" list=$targetList
 add address="64.205.172.0/22" list=$targetList
@@ -301,11 +307,11 @@ add address="65.49.1.0/24" list=$targetList
 add address="65.166.249.0/24" list=$targetList
 add address="65.205.64.0/22" list=$targetList
 add address="65.216.208.0/21" list=$targetList
-add address="66.132.172.0/24" list=$targetList
+add address="66.132.159.0/24" list=$targetList
+add address="66.132.186.0/24" list=$targetList
+add address="66.132.195.0/24" list=$targetList
 add address="66.198.225.0/24" list=$targetList
-add address="66.240.223.0/24" list=$targetList
 add address="67.219.208.0/20" list=$targetList
-add address="69.5.169.0/24" list=$targetList
 add address="69.33.250.0/23" list=$targetList
 add address="69.33.252.0/22" list=$targetList
 add address="69.40.207.0/24" list=$targetList
@@ -323,7 +329,6 @@ add address="76.74.60.0/24" list=$targetList
 add address="76.74.78.0/24" list=$targetList
 add address="77.36.112.0/21" list=$targetList
 add address="77.47.242.0/24" list=$targetList
-add address="77.67.26.0/24" list=$targetList
 add address="77.81.84.0/23" list=$targetList
 add address="77.81.86.0/24" list=$targetList
 add address="77.81.89.0/24" list=$targetList
@@ -334,7 +339,6 @@ add address="77.239.124.0/24" list=$targetList
 add address="78.40.143.0/24" list=$targetList
 add address="78.108.119.0/24" list=$targetList
 add address="78.153.140.0/24" list=$targetList
-add address="79.124.40.0/24" list=$targetList
 add address="79.124.62.0/24" list=$targetList
 add address="80.94.92.0/22" list=$targetList
 add address="80.97.47.0/24" list=$targetList
@@ -500,7 +504,6 @@ add address="96.31.94.0/24" list=$targetList
 add address="96.126.64.0/22" list=$targetList
 add address="96.126.68.0/24" list=$targetList
 add address="98.98.195.0/24" list=$targetList
-add address="100.29.192.0/24" list=$targetList
 add address="100.64.0.0/10" list=$targetList
 add address="101.0.16.0/20" list=$targetList
 add address="101.1.16.0/24" list=$targetList
@@ -526,10 +529,12 @@ add address="102.200.4.0/22" list=$targetList
 add address="102.200.12.0/23" list=$targetList
 add address="102.200.24.0/21" list=$targetList
 add address="102.200.32.0/19" list=$targetList
-add address="102.200.64.0/18" list=$targetList
-add address="102.200.170.0/24" list=$targetList
+add address="102.200.64.0/19" list=$targetList
+add address="102.200.96.0/20" list=$targetList
+add address="102.200.112.0/21" list=$targetList
+add address="102.200.124.0/23" list=$targetList
+add address="102.200.127.0/24" list=$targetList
 add address="102.200.212.0/22" list=$targetList
-add address="102.201.224.0/22" list=$targetList
 add address="102.203.20.0/22" list=$targetList
 add address="102.203.24.0/21" list=$targetList
 add address="102.203.52.0/22" list=$targetList
@@ -1577,8 +1582,8 @@ add address="141.98.8.0/22" list=$targetList
 add address="141.103.0.0/16" list=$targetList
 add address="141.178.0.0/16" list=$targetList
 add address="141.206.128.0/20" list=$targetList
-add address="141.229.116.0/22" list=$targetList
-add address="141.229.120.0/21" list=$targetList
+add address="141.229.122.0/23" list=$targetList
+add address="141.229.124.0/22" list=$targetList
 add address="141.229.128.0/17" list=$targetList
 add address="142.102.0.0/16" list=$targetList
 add address="143.92.32.0/19" list=$targetList
@@ -1609,7 +1614,7 @@ add address="147.90.182.0/24" list=$targetList
 add address="147.90.214.0/24" list=$targetList
 add address="147.90.219.0/24" list=$targetList
 add address="147.119.0.0/16" list=$targetList
-add address="147.185.132.0/24" list=$targetList
+add address="147.185.133.0/24" list=$targetList
 add address="148.148.0.0/16" list=$targetList
 add address="148.178.0.0/16" list=$targetList
 add address="148.185.0.0/16" list=$targetList
@@ -1652,7 +1657,6 @@ add address="155.212.238.0/24" list=$targetList
 add address="155.233.0.0/16" list=$targetList
 add address="155.249.0.0/16" list=$targetList
 add address="156.0.199.0/24" list=$targetList
-add address="156.225.1.0/24" list=$targetList
 add address="156.234.43.0/24" list=$targetList
 add address="156.247.40.0/24" list=$targetList
 add address="156.247.54.0/24" list=$targetList
@@ -1767,7 +1771,6 @@ add address="166.121.0.0/16" list=$targetList
 add address="167.31.0.0/16" list=$targetList
 add address="167.74.0.0/18" list=$targetList
 add address="167.87.0.0/16" list=$targetList
-add address="167.94.145.0/24" list=$targetList
 add address="167.148.201.0/24" list=$targetList
 add address="167.158.0.0/16" list=$targetList
 add address="167.175.0.0/16" list=$targetList
@@ -1831,7 +1834,6 @@ add address="170.247.220.0/22" list=$targetList
 add address="171.26.0.0/16" list=$targetList
 add address="172.16.0.0/12" list=$targetList
 add address="172.94.0.0/17" list=$targetList
-add address="172.110.223.0/24" list=$targetList
 add address="172.111.128.0/17" list=$targetList
 add address="172.247.38.0/24" list=$targetList
 add address="173.44.0.0/19" list=$targetList
@@ -1933,6 +1935,7 @@ add address="185.239.84.0/22" list=$targetList
 add address="185.241.208.0/24" list=$targetList
 add address="185.241.211.0/24" list=$targetList
 add address="185.242.3.0/24" list=$targetList
+add address="185.242.226.0/24" list=$targetList
 add address="185.243.96.0/24" list=$targetList
 add address="185.244.249.0/24" list=$targetList
 add address="185.245.62.0/23" list=$targetList
@@ -2004,7 +2007,7 @@ add address="192.86.165.0/24" list=$targetList
 add address="192.88.6.0/24" list=$targetList
 add address="192.88.104.0/24" list=$targetList
 add address="192.88.117.0/24" list=$targetList
-add address="192.88.118.0/23" list=$targetList
+add address="192.88.118.0/24" list=$targetList
 add address="192.88.120.0/24" list=$targetList
 add address="192.88.122.0/24" list=$targetList
 add address="192.88.128.0/22" list=$targetList
@@ -2194,10 +2197,10 @@ add address="193.32.66.0/23" list=$targetList
 add address="193.32.162.0/24" list=$targetList
 add address="193.46.255.0/24" list=$targetList
 add address="193.47.62.0/24" list=$targetList
+add address="193.84.67.0/24" list=$targetList
 add address="193.139.0.0/16" list=$targetList
 add address="193.142.146.0/23" list=$targetList
 add address="193.143.1.0/24" list=$targetList
-add address="193.163.125.0/24" list=$targetList
 add address="193.178.158.0/24" list=$targetList
 add address="193.202.82.0/23" list=$targetList
 add address="193.226.76.0/24" list=$targetList
@@ -2230,6 +2233,8 @@ add address="195.177.92.0/24" list=$targetList
 add address="195.178.110.0/24" list=$targetList
 add address="195.178.148.0/23" list=$targetList
 add address="195.181.224.0/20" list=$targetList
+add address="195.182.16.0/24" list=$targetList
+add address="195.184.76.0/24" list=$targetList
 add address="196.1.68.0/24" list=$targetList
 add address="196.1.108.0/24" list=$targetList
 add address="196.1.134.0/24" list=$targetList
@@ -2462,6 +2467,7 @@ add address="199.254.190.0/24" list=$targetList
 add address="200.0.60.0/23" list=$targetList
 add address="200.1.0.0/22" list=$targetList
 add address="200.1.4.0/23" list=$targetList
+add address="200.9.206.0/23" list=$targetList
 add address="200.13.64.0/20" list=$targetList
 add address="200.22.0.0/16" list=$targetList
 add address="200.23.137.0/24" list=$targetList
@@ -2473,6 +2479,8 @@ add address="200.34.135.0/24" list=$targetList
 add address="200.34.156.0/24" list=$targetList
 add address="200.71.124.0/22" list=$targetList
 add address="200.189.44.0/22" list=$targetList
+add address="200.194.224.0/22" list=$targetList
+add address="200.202.84.0/22" list=$targetList
 add address="201.148.168.0/22" list=$targetList
 add address="202.0.64.0/24" list=$targetList
 add address="202.0.71.0/24" list=$targetList
@@ -4495,7 +4503,6 @@ add address="205.203.224.0/19" list=$targetList
 add address="205.207.75.0/24" list=$targetList
 add address="205.207.134.0/24" list=$targetList
 add address="205.210.29.0/24" list=$targetList
-add address="205.210.31.0/24" list=$targetList
 add address="205.210.107.0/24" list=$targetList
 add address="205.210.139.0/24" list=$targetList
 add address="205.210.171.0/24" list=$targetList
@@ -4611,13 +4618,13 @@ add address="213.177.179.0/24" list=$targetList
 add address="213.209.159.0/24" list=$targetList
 add address="216.7.96.0/20" list=$targetList
 add address="216.9.224.0/22" list=$targetList
+add address="216.25.90.0/24" list=$targetList
 add address="216.26.224.0/19" list=$targetList
 add address="216.63.240.0/22" list=$targetList
 add address="216.93.48.0/21" list=$targetList
 add address="216.93.96.0/19" list=$targetList
 add address="216.137.144.0/20" list=$targetList
 add address="216.179.128.0/17" list=$targetList
-add address="216.180.246.0/24" list=$targetList
 add address="216.189.29.0/24" list=$targetList
 add address="216.238.36.0/22" list=$targetList
 add address="216.250.16.0/20" list=$targetList
