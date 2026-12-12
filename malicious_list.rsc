@@ -1,7 +1,7 @@
 # Malicious IP address-list update (Blue-Green Deployment)
-# Generated : 2026-12-11 18:06:05 UTC
+# Generated : 2026-12-12 18:06:04 UTC
 # Source    : FireHOL Level1 + Spamhaus DROP
-# Entries   : 4620
+# Entries   : 4619
 
 :global currentActive [/ip firewall raw get [find comment="RAW-1: Drop malicious IPs"] src-address-list]
 :global targetList "malicious_a"
@@ -1582,7 +1582,7 @@ add address="141.103.0.0/16" list=$targetList
 add address="141.178.0.0/16" list=$targetList
 add address="141.206.128.0/20" list=$targetList
 add address="141.229.156.0/23" list=$targetList
-add address="141.229.184.0/21" list=$targetList
+add address="141.229.190.0/23" list=$targetList
 add address="141.229.192.0/18" list=$targetList
 add address="142.102.0.0/16" list=$targetList
 add address="143.92.32.0/19" list=$targetList
@@ -1613,7 +1613,7 @@ add address="147.90.182.0/24" list=$targetList
 add address="147.90.214.0/24" list=$targetList
 add address="147.90.219.0/24" list=$targetList
 add address="147.119.0.0/16" list=$targetList
-add address="147.185.133.0/24" list=$targetList
+add address="147.185.132.0/24" list=$targetList
 add address="148.148.0.0/16" list=$targetList
 add address="148.178.0.0/16" list=$targetList
 add address="148.185.0.0/16" list=$targetList
@@ -2072,7 +2072,6 @@ add address="192.149.20.0/24" list=$targetList
 add address="192.149.54.0/24" list=$targetList
 add address="192.149.209.0/24" list=$targetList
 add address="192.150.239.0/24" list=$targetList
-add address="192.152.86.0/23" list=$targetList
 add address="192.152.119.0/24" list=$targetList
 add address="192.152.194.0/24" list=$targetList
 add address="192.152.197.0/24" list=$targetList
