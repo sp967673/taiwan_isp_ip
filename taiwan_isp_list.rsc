@@ -815,7 +815,7 @@ add address=103.118.24.0/22 list=TW_temp
 add address=103.118.148.0/23 list=TW_temp
 add address=103.118.204.0/22 list=TW_temp
 add address=103.118.212.0/22 list=TW_temp
-add address=103.118.220.0/22 list=TW_temp
+add address=103.118.216.0/21 list=TW_temp
 add address=103.119.212.0/22 list=TW_temp
 add address=103.120.148.0/22 list=TW_temp
 add address=103.122.16.0/22 list=TW_temp
@@ -944,6 +944,7 @@ add address=103.168.154.0/23 list=TW_temp
 add address=103.168.156.0/23 list=TW_temp
 add address=103.169.46.0/23 list=TW_temp
 add address=103.169.106.0/23 list=TW_temp
+add address=103.169.126.0/23 list=TW_temp
 add address=103.172.126.0/23 list=TW_temp
 add address=103.172.129.0/24 list=TW_temp
 add address=103.173.94.0/23 list=TW_temp
@@ -1395,7 +1396,6 @@ add address=119.31.176.0/20 list=TW_temp
 add address=119.75.240.0/20 list=TW_temp
 add address=119.77.128.0/17 list=TW_temp
 add address=119.160.240.0/20 list=TW_temp
-add address=120.29.217.196/31 list=TW_temp
 add address=120.96.0.0/11 list=TW_temp
 add address=120.138.50.64/26 list=TW_temp
 add address=121.12.220.199/32 list=TW_temp
@@ -1650,6 +1650,7 @@ add address=142.4.161.48/29 list=TW_temp
 add address=142.4.162.8/29 list=TW_temp
 add address=142.4.162.16/29 list=TW_temp
 add address=142.249.60.0/23 list=TW_temp
+add address=142.249.176.0/24 list=TW_temp
 add address=143.14.151.0/24 list=TW_temp
 add address=143.20.81.0/24 list=TW_temp
 add address=143.246.48.0/24 list=TW_temp
@@ -2083,7 +2084,6 @@ add address=172.226.160.32/28 list=TW_temp
 add address=172.253.88.224/27 list=TW_temp
 add address=172.253.89.0/27 list=TW_temp
 add address=172.253.239.128/26 list=TW_temp
-add address=173.82.107.0/24 list=TW_temp
 add address=173.194.93.0/24 list=TW_temp
 add address=173.194.171.0/25 list=TW_temp
 add address=173.244.40.0/24 list=TW_temp
@@ -2435,7 +2435,6 @@ add address=204.237.177.0/24 list=TW_temp
 add address=205.252.17.224/27 list=TW_temp
 add address=206.54.48.16/28 list=TW_temp
 add address=206.63.133.0/24 list=TW_temp
-add address=206.63.178.0/24 list=TW_temp
 add address=206.127.144.0/20 list=TW_temp
 add address=206.209.79.0/24 list=TW_temp
 add address=207.226.238.0/24 list=TW_temp
@@ -2527,8 +2526,7 @@ add address=211.79.111.0/24 list=TW_temp
 add address=211.79.112.0/20 list=TW_temp
 add address=211.79.128.0/17 list=TW_temp
 add address=211.155.192.0/20 list=TW_temp
-add address=211.167.40.0/21 list=TW_temp
-add address=211.167.48.0/20 list=TW_temp
+add address=211.167.32.0/19 list=TW_temp
 add address=212.11.61.100/32 list=TW_temp
 add address=212.115.53.0/24 list=TW_temp
 add address=212.115.54.0/23 list=TW_temp
