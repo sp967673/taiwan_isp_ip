@@ -1,7 +1,7 @@
 # Malicious IP address-list update (Blue-Green Deployment)
-# Generated : 2026-12-20 18:06:04 UTC
+# Generated : 2026-12-21 18:06:04 UTC
 # Source    : FireHOL Level1 + Spamhaus DROP
-# Entries   : 4618
+# Entries   : 4626
 
 :global currentActive [/ip firewall raw get [find comment="RAW-1: Drop malicious IPs"] src-address-list]
 :global targetList "malicious_a"
@@ -269,6 +269,8 @@ add address="49.156.160.0/19" list=$targetList
 add address="49.236.240.0/20" list=$targetList
 add address="49.238.64.0/18" list=$targetList
 add address="50.16.16.211/32" list=$targetList
+add address="52.128.228.0/24" list=$targetList
+add address="52.128.230.0/24" list=$targetList
 add address="57.14.0.0/15" list=$targetList
 add address="57.37.0.0/16" list=$targetList
 add address="58.2.0.0/17" list=$targetList
@@ -400,6 +402,7 @@ add address="86.107.72.0/24" list=$targetList
 add address="86.107.193.0/24" list=$targetList
 add address="86.107.194.0/23" list=$targetList
 add address="86.111.228.0/24" list=$targetList
+add address="87.83.207.0/24" list=$targetList
 add address="87.120.104.0/24" list=$targetList
 add address="87.121.84.0/24" list=$targetList
 add address="87.228.25.0/24" list=$targetList
@@ -451,6 +454,7 @@ add address="91.202.233.0/24" list=$targetList
 add address="91.204.224.0/22" list=$targetList
 add address="91.206.71.0/24" list=$targetList
 add address="91.206.169.0/24" list=$targetList
+add address="91.210.146.0/24" list=$targetList
 add address="91.214.109.0/24" list=$targetList
 add address="91.215.85.0/24" list=$targetList
 add address="91.218.236.0/22" list=$targetList
@@ -499,6 +503,7 @@ add address="94.154.43.0/24" list=$targetList
 add address="94.154.46.0/24" list=$targetList
 add address="94.183.168.0/24" list=$targetList
 add address="94.183.174.0/24" list=$targetList
+add address="95.85.244.0/24" list=$targetList
 add address="95.129.80.0/21" list=$targetList
 add address="95.155.168.0/22" list=$targetList
 add address="95.155.174.0/23" list=$targetList
@@ -753,6 +758,7 @@ add address="103.100.156.0/22" list=$targetList
 add address="103.100.244.0/24" list=$targetList
 add address="103.101.4.0/22" list=$targetList
 add address="103.101.64.0/24" list=$targetList
+add address="103.101.85.0/24" list=$targetList
 add address="103.101.93.0/24" list=$targetList
 add address="103.101.94.0/24" list=$targetList
 add address="103.102.39.0/24" list=$targetList
@@ -1321,9 +1327,11 @@ add address="103.211.136.0/22" list=$targetList
 add address="103.211.174.0/23" list=$targetList
 add address="103.212.32.0/22" list=$targetList
 add address="103.212.60.0/22" list=$targetList
+add address="103.212.98.0/24" list=$targetList
 add address="103.212.104.0/22" list=$targetList
 add address="103.213.252.0/23" list=$targetList
 add address="103.214.36.0/22" list=$targetList
+add address="103.214.74.0/24" list=$targetList
 add address="103.215.8.0/22" list=$targetList
 add address="103.215.80.0/22" list=$targetList
 add address="103.218.220.0/22" list=$targetList
