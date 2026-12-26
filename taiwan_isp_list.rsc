@@ -649,6 +649,8 @@ add address=79.176.71.0/24 list=TW_temp
 add address=79.176.72.0/22 list=TW_temp
 add address=79.176.76.0/24 list=TW_temp
 add address=79.176.81.0/24 list=TW_temp
+add address=79.176.140.0/24 list=TW_temp
+add address=79.176.143.0/24 list=TW_temp
 add address=80.43.242.0/23 list=TW_temp
 add address=80.89.0.0/24 list=TW_temp
 add address=80.245.108.0/24 list=TW_temp
@@ -674,6 +676,10 @@ add address=85.12.7.144/28 list=TW_temp
 add address=85.113.86.0/23 list=TW_temp
 add address=85.149.222.0/24 list=TW_temp
 add address=85.237.206.0/23 list=TW_temp
+add address=87.81.249.122/31 list=TW_temp
+add address=87.81.250.122/31 list=TW_temp
+add address=87.81.251.122/31 list=TW_temp
+add address=87.81.253.122/31 list=TW_temp
 add address=87.84.170.0/23 list=TW_temp
 add address=87.245.219.32/27 list=TW_temp
 add address=87.245.238.128/27 list=TW_temp
@@ -949,7 +955,6 @@ add address=103.162.84.0/23 list=TW_temp
 add address=103.164.130.0/23 list=TW_temp
 add address=103.166.81.0/24 list=TW_temp
 add address=103.167.250.0/23 list=TW_temp
-add address=103.168.154.0/23 list=TW_temp
 add address=103.168.156.0/23 list=TW_temp
 add address=103.169.46.0/23 list=TW_temp
 add address=103.169.106.0/23 list=TW_temp
@@ -1405,6 +1410,7 @@ add address=119.31.176.0/20 list=TW_temp
 add address=119.75.240.0/20 list=TW_temp
 add address=119.77.128.0/17 list=TW_temp
 add address=119.160.240.0/20 list=TW_temp
+add address=120.29.217.196/31 list=TW_temp
 add address=120.96.0.0/11 list=TW_temp
 add address=120.138.50.64/26 list=TW_temp
 add address=121.12.220.199/32 list=TW_temp
@@ -2094,7 +2100,6 @@ add address=172.226.160.32/28 list=TW_temp
 add address=172.253.88.224/27 list=TW_temp
 add address=172.253.89.0/27 list=TW_temp
 add address=172.253.239.128/26 list=TW_temp
-add address=173.82.107.0/24 list=TW_temp
 add address=173.194.93.0/24 list=TW_temp
 add address=173.194.171.0/25 list=TW_temp
 add address=173.244.40.0/24 list=TW_temp
@@ -2173,7 +2178,6 @@ add address=180.87.77.64/30 list=TW_temp
 add address=180.87.77.72/29 list=TW_temp
 add address=180.87.77.80/30 list=TW_temp
 add address=180.87.78.0/24 list=TW_temp
-add address=180.87.185.134/31 list=TW_temp
 add address=180.92.0.0/20 list=TW_temp
 add address=180.94.30.0/23 list=TW_temp
 add address=180.176.0.0/15 list=TW_temp
