@@ -1,7 +1,7 @@
 # Malicious IP address-list update (Blue-Green Deployment)
-# Generated : 2026-12-27 18:06:04 UTC
+# Generated : 2026-12-28 18:06:04 UTC
 # Source    : FireHOL Level1 + Spamhaus DROP
-# Entries   : 4626
+# Entries   : 4624
 
 :global currentActive [/ip firewall raw get [find comment="RAW-1: Drop malicious IPs"] src-address-list]
 :global targetList "malicious_a"
@@ -507,7 +507,6 @@ add address="95.85.244.0/24" list=$targetList
 add address="95.129.80.0/21" list=$targetList
 add address="95.155.168.0/22" list=$targetList
 add address="95.155.174.0/23" list=$targetList
-add address="95.164.131.0/24" list=$targetList
 add address="95.164.162.0/24" list=$targetList
 add address="95.169.180.0/24" list=$targetList
 add address="96.31.94.0/24" list=$targetList
@@ -1605,7 +1604,6 @@ add address="141.103.0.0/16" list=$targetList
 add address="141.178.0.0/16" list=$targetList
 add address="141.206.128.0/20" list=$targetList
 add address="141.229.156.0/23" list=$targetList
-add address="141.229.246.0/23" list=$targetList
 add address="141.229.248.0/21" list=$targetList
 add address="142.102.0.0/16" list=$targetList
 add address="143.92.32.0/19" list=$targetList
